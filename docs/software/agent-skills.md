@@ -40,9 +40,11 @@ provider 会扫描的用户级目录，但只有在 Zeta 打开 `enableAgentsUse
 
 当前的实际内容很少，这是有意的：
 
-- **系统作用域目前只有一个技能**：`linxira-config`，由 `linxira-config-hub`
-  的 PKGBUILD 安装。配套清单 `/usr/share/linxira/agent/capabilities.json`
-  记录它能做什么、哪些命令需要 root。
+- **系统作用域目前有两个技能**：`linxira-config`（由 `linxira-config-hub` 的 PKGBUILD 安装）
+  和 `linxira-android`（由 `linxira-gaming-manager` 的 PKGBUILD 安装）。配套清单
+  `/usr/share/linxira/agent/capabilities.json`（`linxira-config capabilities --json`）
+  记录 `linxira-config`、`linxira-crash`、`linxira-android` 的稳定命令条目、所需权限、
+  是否变更、输出类型以及系统技能路径。
 - **工作区作用域目前也只有一个**：崩溃监视物化的 `diagnose-crash`。
 - 项目作用域由用户自己决定装哪个 profile，系统不预置。
 
@@ -88,7 +90,8 @@ Zeta 启动时按 provider 优先级依次加载技能，**同名先到先得**�
 
 结果就是：原生的 `.zeta` 版本会盖过同名的 `.agents` 版本；而 `.agents/`
 这一层正是 `linxira-skills` 与各组件物化技能的地方。系统技能目录不在默认扫描
-路径里，它通过 `capabilities.json` 的 `skill` 字段被显式引用——agent 读清单就能找到它。
+路径里；清单的 `skill`（`linxira-config`）与 `systemSkills` 列表（当前含
+`linxira-config` 与 `linxira-android`）显式给出它们的路径——agent 读清单就能找到。
 
 `agents` provider 有自己的用户级与项目级开关（`enableAgentsUser` /
 `enableAgentsProject`）；关闭 Claude、Codex 等 provider 不会连带关闭它。
@@ -149,8 +152,7 @@ profile：
 - 已初始化的仓库再次 `init` 会报错，要求改用 `update` 或 `uninstall`。
 - `linxira-skills` 没有用户作用域安装入口；`~/.agents/skills` 是否被加载取决于 Zeta 的
   `enableAgentsUser` 开关，手工放到那里也不等于一定生效。
-- 系统技能目录不在 Zeta 的默认扫描路径中，只能通过 `capabilities.json` 的
-  `skill` 字段被引用。
+- 系统技能目录不在 Zeta 的默认扫描路径中；路径由清单的 `skill` 与 `systemSkills` 条目给出。
 - 技能发现只看一层目录；嵌套目录必须靠 router 与 `AGENTS.md` 引导，而不是自动扫描。
 - CLI 不运行 `git add`、不修改源码 submodule、不抓取上游、不发网络请求。
 - 只有列出的五个 profile；未通过评审的第三方内容不进入可安装 payload。
@@ -160,4 +162,5 @@ profile：
 - 安装器与布局：[`linxira-skills`](https://github.com/Linxira/linxira-skills)
   仓库的 `docs/INSTALLATION_ARCHITECTURE.md` 与 `docs/SKILL_LOADING_POLICY.md`。
 - 工作区物化：`linxira-crash-watch` 仓库的 `src/linxira_crash_watch/workspace.py`。
-- 系统技能与清单：`linxira-config-hub` 仓库的 `agent/` 目录。
+- 系统技能与清单：`linxira-config-hub` 仓库的 `agent/` 目录（`linxira-config`），以及
+  `linxira-gaming-manager` 仓库的 `agent/skills/linxira-android/`。

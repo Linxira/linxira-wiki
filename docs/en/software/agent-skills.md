@@ -33,7 +33,13 @@ Once discovered, a skill enters the context, so it has a cost. Which scope it si
 
 What actually exists today is deliberately little:
 
-- **The system scope has a single skill**: `linxira-config`, installed by the `linxira-config-hub` PKGBUILD. Its companion manifest `/usr/share/linxira/agent/capabilities.json` records what it can do and which commands need root.
+- **The system scope has two skills**: `linxira-config` (installed by the
+  `linxira-config-hub` PKGBUILD) and `linxira-android` (installed by the
+  `linxira-gaming-manager` PKGBUILD). Their companion manifest
+  `/usr/share/linxira/agent/capabilities.json` (`linxira-config capabilities
+  --json`) records stable command entries for `linxira-config`,
+  `linxira-crash`, and `linxira-android`, including privilege, mutating,
+  output type, required tools, and system skill paths.
 - **The workspace scope also has a single one**: `diagnose-crash`, materialised by Crash Watch.
 - The project scope holds whichever profile the user installs; the system pre-installs nothing there.
 
@@ -67,7 +73,7 @@ At startup Zeta loads skills in provider priority order, **first come, first ser
 3. `opencode` (55) and `github` (30);
 4. finally Zeta's auto-learned (managed) skills (5), which always yield to an authored skill of the same name.
 
-The outcome: a native `.zeta` version beats a same-named `.agents` version, and `.agents/` is exactly where `linxira-skills` and the components materialise skills. The system skill directory is not on the default scan path; it is referenced explicitly through the `skill` field of `capabilities.json`, so an agent that reads the manifest can find it.
+The outcome: a native `.zeta` version beats a same-named `.agents` version, and `.agents/` is exactly where `linxira-skills` and the components materialise skills. The system skill directory is not on the default scan path; the manifest's `skill` field (`linxira-config`) and `systemSkills` list (currently `linxira-config` and `linxira-android`) point to them explicitly, so an agent that reads the manifest can find them.
 
 The `agents` provider has its own user-level and project-level switches (`enableAgentsUser`, `enableAgentsProject`); disabling Claude, Codex or other providers does not turn it off.
 
@@ -116,7 +122,7 @@ A workspace materialises only the single skill its own subsystem needs. Since cr
 - `init` must run inside a Git repository (or one of its subdirectories); any other directory fails with an error.
 - Running `init` again in an initialised repository fails and asks for `update` or `uninstall` instead.
 - `linxira-skills` has no user-scope install path; whether `~/.agents/skills` loads depends on Zeta's `enableAgentsUser` switch, so placing skills there by hand does not guarantee they take effect.
-- The system skill directory is not on Zeta's default scan path and is only reachable through the `skill` field of `capabilities.json`.
+- The system skill directory is not on Zeta's default scan path; paths are reachable through the manifest's `skill` and `systemSkills` entries.
 - Skill discovery sees one directory layer; nested directories rely on the router and `AGENTS.md` guidance rather than automatic scanning.
 - The CLI does not run `git add`, modify source submodules, fetch upstream, or make network requests.
 - Only the five listed profiles exist; third-party material that has not passed review is not part of the installable payload.
@@ -125,4 +131,4 @@ A workspace materialises only the single skill its own subsystem needs. Since cr
 
 - Installer and layout: `docs/INSTALLATION_ARCHITECTURE.md` and `docs/SKILL_LOADING_POLICY.md` in the [`linxira-skills`](https://github.com/Linxira/linxira-skills) repository.
 - Workspace materialisation: `src/linxira_crash_watch/workspace.py` in the `linxira-crash-watch` repository.
-- System skill and manifest: the `agent/` directory in the `linxira-config-hub` repository.
+- System skill and manifest: the `agent/` directory in the `linxira-config-hub` repository (`linxira-config`) and `agent/skills/linxira-android/` in `linxira-gaming-manager`.
