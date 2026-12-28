@@ -1,6 +1,6 @@
 # Arch Wiki
 
-Linxira OS 直接基于 Arch Linux 构建。Arch Wiki 是系统管理、软件包、硬件和桌面配置的首要上游文档。
+Linxira 直接基于 Arch Linux 构建。Arch Wiki 是系统管理、软件包、硬件和桌面配置的首要上游文档。
 
 ## 为什么参考 Arch Wiki
 

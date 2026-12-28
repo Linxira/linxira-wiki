@@ -127,9 +127,9 @@ profile：
   演示与中文科研文档技能（含 vendored 的 Apache-2.0 / MIT 改编，见
   `THIRD_PARTY_NOTICES.md`）。
 
-!!! note "尚未发布到 npm"
-    安装架构文档标注该包**尚未发布到 npm**。上面的 `npx` 形式以发布为前提；
-    在发布之前只能使用本地构建的包，不要假定 `@linxiraos/linxira-skills` 已可下载。
+!!! note "已发布到 npm"
+    该包已发布到 npm，包名为 `@linxiraos/linxira-skills`；上面的 `npx` 形式
+    会直接从 npm 下载并运行它。
 
 ## 分离规则
 

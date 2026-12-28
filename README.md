@@ -1,6 +1,6 @@
 # Linxira Wiki
 
-The official Linxira OS wiki, built with MkDocs (Material theme) and published
+The official Linxira wiki, built with MkDocs (Material theme) and published
 at **https://linxira.github.io/linxira-wiki/**.
 
 The wiki is bilingual with one page tree and a language selector: the Chinese
@@ -11,7 +11,7 @@ software usage is documented in both languages; Zeta and Linxira Bio SDK are
 external products, so their pages are entry points to their own documentation,
 not copies of it.
 
-The wiki records only what is unique to Linxira OS — the installer, Welcome,
+The wiki records only what is unique to Linxira — the installer, Welcome,
 Shelly, Config Hub, the software catalog, workflows, and branding — and
 discusses each project's design rationale: why it exists, its responsibility
 boundaries, when to use which tool, and the permission model. Generic Arch
@@ -29,7 +29,7 @@ not here.
 
 ## Contents
 
-- **首页**: what Linxira OS is (a KDE Plasma / COSMIC personal scientific
+- **首页**: what Linxira is (a KDE Plasma / COSMIC personal scientific
   workstation distribution built directly on Arch Linux) and the documentation
   scope.
 - **项目总览** (`docs/software/`): the cross-project map — Config CLI, Components, Recovery
@@ -81,10 +81,10 @@ https://linxira.github.io/linxira-wiki/.
 
 ## 简体中文
 
-Linxira OS 官方 wiki，使用 MkDocs（Material 主题）构建，发布于
+Linxira 官方 wiki，使用 MkDocs（Material 主题）构建，发布于
 **https://linxira.github.io/linxira-wiki/**。
 
-本 wiki 只记录 Linxira OS 独有的内容 —— 安装器、Welcome、Shelly、Config Hub、
+本 wiki 只记录 Linxira 独有的内容 —— 安装器、Welcome、Shelly、Config Hub、
 软件目录、工作流与品牌系统 —— 并讨论每个项目的设计缘由：为什么存在、职责边界、
 何时用哪个工具、权限模型。通用 Arch Linux、KDE、systemd、pacman 与硬件话题请
 参考 [Arch Wiki](https://wiki.archlinux.org/)。具体项目的内部设计、数据结构与
@@ -92,7 +92,7 @@ Linxira OS 官方 wiki，使用 MkDocs（Material 主题）构建，发布于
 
 ## 内容
 
-- **首页**：Linxira OS 是什么（直接基于 Arch Linux 构建的 KDE Plasma / COSMIC
+- **首页**：Linxira 是什么（直接基于 Arch Linux 构建的 KDE Plasma / COSMIC
   个人科学工作站发行版）与文档范围。
 - **项目总览**：跨项目地图 —— Config CLI、Components、恢复诊断、工作区守护与
   WSL 发行版 —— 附由 `linxira-os/governance/repositories.yaml` 生成的归属表。

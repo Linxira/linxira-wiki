@@ -1,6 +1,6 @@
 # Direct Arch 架构
 
-Linxira OS 直接基于 Arch Linux 构建。系统使用 Arch 官方仓库、`pacman` 和滚动更新模型，不经过 Debian、Ubuntu 或 Linux Mint，也不存在从 `pacman` 转换到 `apt` 的兼容层。
+Linxira 直接基于 Arch Linux 构建。系统使用 Arch 官方仓库、`pacman` 和滚动更新模型，不经过 Debian、Ubuntu 或 Linux Mint，也不存在从 `pacman` 转换到 `apt` 的兼容层。
 
 ## 组件职责
 

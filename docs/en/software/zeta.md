@@ -37,9 +37,9 @@ surface does not mean changing state.
 
 **It does not own**:
 
-- It is not a Linxira OS system base. It is absent from the `linxira-os` repository
+- It is not a Linxira system base. It is absent from the `linxira-os` repository
   governance list and the software ownership table; system installation, updates, drivers
-  and desktop integration belong to the respective Linxira OS repositories. Desktop images
+  and desktop integration belong to the respective Linxira repositories. Desktop images
   still preinstall it as an add-on suite under the policy below.
 - It does not define the upstream runtime. OMP is the runtime tree it integrates; Pi and
   Pi Web are semantic-port sources, never raw merge sources.
@@ -77,7 +77,7 @@ package:
 The released CLI installs from the npm package `@linxiraos/zeta`
 (`npm i -g @linxiraos/zeta`, or `bun add -g @linxiraos/zeta`). That package
 currently requires Bun >= 1.4.4; `@linxiraos/ide` (used by `zetaide`) requires
-Node.js >= 18. Linxira OS standard installs and WSL preinstall Node.js, npm and
+Node.js >= 18. Linxira standard installs and WSL preinstall Node.js, npm and
 Bun; other systems need to provide the matching runtime. The exact install
 steps, the complete command reference and configuration options are in the
 runtime docs linked below — this page does not copy them.

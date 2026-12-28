@@ -1,6 +1,6 @@
 # Direct Arch architecture
 
-Linxira OS is built directly on Arch Linux. It uses the official Arch repositories, `pacman` and the rolling-release model. It does not go through Debian, Ubuntu or Linux Mint, and there is no compatibility layer translating `pacman` into `apt`.
+Linxira is built directly on Arch Linux. It uses the official Arch repositories, `pacman` and the rolling-release model. It does not go through Debian, Ubuntu or Linux Mint, and there is no compatibility layer translating `pacman` into `apt`.
 
 ## Component responsibilities
 

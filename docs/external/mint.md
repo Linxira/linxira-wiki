@@ -20,7 +20,7 @@
 
 ## 当前架构差异
 
-当前 Linxira OS 与这条历史路线的主要差异：
+当前 Linxira 与这条历史路线的主要差异：
 
 - 直接使用 Arch Linux 官方仓库、`pacman` 和滚动更新模型
 - 默认桌面环境为 KDE Plasma

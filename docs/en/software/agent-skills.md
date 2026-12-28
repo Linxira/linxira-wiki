@@ -102,8 +102,8 @@ Profiles:
 - `science-research-core`: extends that with chemistry, physics, crop/plant, ecology, animal physiology, biochemistry and medical/translational study design.
 - `research-communication-core`: `core` plus 44 manuscript, citation, formatting, figure, document, LaTeX, presentation and Chinese research-document skills (including vendored Apache-2.0 / MIT adaptations; see `THIRD_PARTY_NOTICES.md`).
 
-!!! note "Not yet published to npm"
-    The installation architecture document states that the package **has not been published to npm**. The `npx` forms above assume a published package; until then only a locally built package can be used, and `@linxiraos/linxira-skills` must not be assumed downloadable.
+!!! note "Published to npm"
+    The package is published to npm as `@linxiraos/linxira-skills`; the `npx` forms above download and run it from npm.
 
 ## Separation rule
 

@@ -1,6 +1,6 @@
 # Branding system
 
-Linxira OS uses its own brand identity, fully independent of upstream distributions.
+Linxira uses its own brand identity, fully independent of upstream distributions.
 
 ## Brand assets
 
@@ -37,7 +37,7 @@ Canonical Scale L uses the colours below. Colour values are written as uppercase
 
 ## System identity
 
-Linxira OS modifies the following files to present its own branding:
+Linxira modifies the following files to present its own branding:
 
 - `/etc/os-release`
 - `/etc/lsb-release`

@@ -4,7 +4,7 @@
 
 An **agent workspace** is the directory an agent starts in: `--cwd` points at it, and sessions and evidence are written inside it. It is not a global scratch directory but a **fixed landing place per purpose** — one subsystem per workspace, never shared.
 
-Linxira OS provides two fixed system workspaces:
+Linxira provides two fixed system workspaces:
 
 | Workspace | Path | Purpose | Owner and entry point |
 |---|---|---|---|

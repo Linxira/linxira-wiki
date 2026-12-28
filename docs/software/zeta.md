@@ -30,8 +30,8 @@ Zeta 是构建在 OMP 运行时之上的 Bun 原生编码 agent 发行版。它�
 
 **不归它**：
 
-- 不是 Linxira OS 的系统底座。它不在 `linxira-os` 的仓库治理清单与软件所有权表中，
-  系统安装、更新、驱动与桌面集成由各自的 Linxira OS 仓库负责；但桌面镜像会按
+- 不是 Linxira 的系统底座。它不在 `linxira-os` 的仓库治理清单与软件所有权表中，
+  系统安装、更新、驱动与桌面集成由各自的 Linxira 仓库负责；但桌面镜像会按
   产品策略把它作为附加套件预装（见下）。
 - 不定义上游运行时本身。OMP 是它集成的运行时树，Pi / Pi Web 只是功能工作的语义
   移植来源，不是原始合并来源。
@@ -65,7 +65,7 @@ Zeta 是构建在 OMP 运行时之上的 Bun 原生编码 agent 发行版。它�
 
 已发布的 CLI 通过 npm 包 `@linxiraos/zeta` 安装（`npm i -g @linxiraos/zeta`，或
 `bun add -g @linxiraos/zeta`）。该包当前要求 Bun >= 1.4.4；`zetaide` 使用的
-`@linxiraos/ide` 要求 Node.js >= 18。Linxira OS 标准基线与 WSL 已同时预装
+`@linxiraos/ide` 要求 Node.js >= 18。Linxira 标准基线与 WSL 已同时预装
 Node.js、npm 与 Bun，其他系统需要自行提供相应运行时。具体的安装步骤、完整
 命令参考与配置项见下方运行时文档，本页不复制。
 

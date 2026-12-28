@@ -1,6 +1,6 @@
 # 品牌系统
 
-Linxira OS 使用自有品牌标识，完全独立于上游发行版。
+Linxira 使用自有品牌标识，完全独立于上游发行版。
 
 ## 品牌资产
 
@@ -36,7 +36,7 @@ canonical Scale L 使用以下品牌色。颜色值在代码和设计资产中�
 
 ## 系统标识
 
-Linxira OS 修改了以下文件以显示自有品牌：
+Linxira 修改了以下文件以显示自有品牌：
 
 - `/etc/os-release`
 - `/etc/lsb-release`

@@ -1,14 +1,14 @@
 # linxira-wiki · Agent 开发规范
 
 > **档位:S(治理与发布核心)**
-> 本仓职责:Linxira OS 官方用户文档仓 —— 人读 MkDocs 站点 + AI 可读形态;同时是**系统源仓**
+> 本仓职责:Linxira 官方用户文档仓 —— 人读 MkDocs 站点 + AI 可读形态;同时是**系统源仓**
 > (有 `VERSION` + `release.yml`,进全自动发布链)。
 > 通用条款(全局硬约束、发布链、文档纪律等)**一律见**工作区总纲 `f:\Linxira-OS\AGENTS.md`
 > 与发布规范 `linxira-os/docs/RELEASE_STANDARD.md`,本文件不复述,只写本仓特有事项。
 > 冲突时以本文件为准。
 
 ## 职责与边界
-- 只记录 Linxira OS **独有**内容(安装器、Welcome、Shelly、Config Hub、软件目录、工作流、品牌);
+- 只记录 Linxira **独有**内容(安装器、Welcome、Shelly、Config Hub、软件目录、工作流、品牌);
   通用 Arch/KDE/systemd/pacman/硬件话题外链 Arch Wiki。
 - 两种同源形态,唯一真相源:`docs/`(人读,中文 MkDocs)与 `ai/`(AI 读:`manifest.json` + `topics/*.md`)。
 - 项目内部设计/数据结构/实现决策属各项目自己的仓库,不写在本 wiki。

@@ -1,6 +1,6 @@
 # Preinstalled tools
 
-The Linxira OS base system stays compact: a full installation needs no network. The Node.js, npm and Bun runtimes are part of the standard baseline; large research, AI and development environments are installed either as optional presets in the installer or through Config Hub after first boot.
+The Linxira base system stays compact: a full installation needs no network. The Node.js, npm and Bun runtimes are part of the standard baseline; large research, AI and development environments are installed either as optional presets in the installer or through Config Hub after first boot.
 
 ## Base desktop
 

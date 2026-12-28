@@ -20,7 +20,7 @@
 
 ## Current architecture differences
 
-The main differences between the current Linxira OS and this historical route:
+The main differences between the current Linxira and this historical route:
 
 - Uses the official Arch Linux repositories, `pacman` and the rolling-release model directly
 - KDE Plasma is the default desktop environment

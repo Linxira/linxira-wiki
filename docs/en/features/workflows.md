@@ -50,7 +50,7 @@ The base preset installs Apptainer. Specific tools such as BWA, SAMtools and Nex
 
 ## Product boundary
 
-Linxira OS targets personal science workstations and desktop supercomputing. It is not recommended as a large-scale enterprise rolling server; services and development environments that need reproducible deployment should use pinned images, containers or another isolated runtime.
+Linxira targets personal science workstations and desktop supercomputing. It is not recommended as a large-scale enterprise rolling server; services and development environments that need reproducible deployment should use pinned images, containers or another isolated runtime.
 
 ---
 

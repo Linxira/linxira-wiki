@@ -1,6 +1,6 @@
-# Linxira OS Wiki
+# Linxira Wiki
 
-Linxira OS is a KDE Plasma personal science workstation distribution built directly on Arch Linux, aimed at desktop supercomputing, scientific computing, AI, engineering, bioinformatics and container development.
+Linxira is a KDE Plasma personal science workstation distribution built directly on Arch Linux, aimed at desktop supercomputing, scientific computing, AI, engineering, bioinformatics and container development.
 
 ## This site and the other two
 
@@ -16,7 +16,7 @@ Three sites, three different jobs — don't mix them up:
 
 ## Scope of this documentation
 
-This documentation covers only the installer, Welcome, Shelly, Config Hub, software catalog, workflows and branding behaviour that are unique to Linxira OS. For generic Arch Linux, KDE, systemd, pacman and hardware configuration, refer to the [Arch Wiki](external/arch-wiki.md) first.
+This documentation covers only the installer, Welcome, Shelly, Config Hub, software catalog, workflows and branding behaviour that are unique to Linxira. For generic Arch Linux, KDE, systemd, pacman and hardware configuration, refer to the [Arch Wiki](external/arch-wiki.md) first.
 
 The wiki discusses **the general design of each project**: why it exists, its responsibility boundary, when to use which component, and its permission model. The full list is in the [project overview](#project-overview). Internal design, data structures and implementation decisions live in each project's own `document/` directory, not here.
 
@@ -38,7 +38,7 @@ The [software index](software/index.md#project-overview) carries the full reposi
 
 ## Boundaries of use
 
-Linxira OS is intended for personal workstations and desktop compute nodes. Because it follows a rolling release model, it is not recommended for large-scale enterprise server deployments. When you need pinned dependencies, reproducible builds or server-style development environments, use version-pinned containers or another isolated environment.
+Linxira is intended for personal workstations and desktop compute nodes. Because it follows a rolling release model, it is not recommended for large-scale enterprise server deployments. When you need pinned dependencies, reproducible builds or server-style development environments, use version-pinned containers or another isolated environment.
 
 Linxira OS is an independent project. It is not affiliated with, or endorsed by, Arch Linux.
 

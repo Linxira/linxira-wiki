@@ -2,7 +2,7 @@
 
 ## Why it exists
 
-The risk in a rolling release is not "updating" but "updating with no way back". Linxira OS answers this by making updating and snapshotting one thing: a bootable Timeshift snapshot is taken automatically before every update, and if something breaks you return to the pre-update system from the GRUB snapshot menu. `linxira-update` owns the "check and remind" half of that — the background timer, the tray and desktop notifications, and the Welcome update card all read the same status file; by default it only reminds and never acts.
+The risk in a rolling release is not "updating" but "updating with no way back". Linxira answers this by making updating and snapshotting one thing: a bootable Timeshift snapshot is taken automatically before every update, and if something breaks you return to the pre-update system from the GRUB snapshot menu. `linxira-update` owns the "check and remind" half of that — the background timer, the tray and desktop notifications, and the Welcome update card all read the same status file; by default it only reminds and never acts.
 
 ## Scope
 

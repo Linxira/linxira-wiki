@@ -25,7 +25,7 @@ userland.
   whether to build a long-term support edition on its LTS.
 - **Arch Linux ARM (indefinitely deferred)**: the previously planned ARM edition
   based on Arch Linux ARM for devices with special chips is indefinitely
-  deferred. Linxira OS will revisit it only after NVIDIA ships its
+  deferred. Linxira will revisit it only after NVIDIA ships its
   next-generation DGX and the project has sufficient budget. It is not released,
   has no fixed date, and is not a current product commitment. Linxira OS is not
   affiliated with or endorsed by the Arch Linux ARM project.
@@ -39,7 +39,7 @@ userland.
 | Arch Linux ARM (indefinitely deferred) | Arch Linux ARM | ARM edition for special-chip devices (shelved) | No schedule | If ever started, must stay removable | Indefinitely deferred (revisit only after NVIDIA ships its next-generation DGX and the project has sufficient budget) |
 
 **Indefinitely deferred: Arch Linux ARM edition.** The previously planned Arch
-Linux ARM edition is indefinitely deferred. Linxira OS will revisit it only
+Linux ARM edition is indefinitely deferred. Linxira will revisit it only
 after NVIDIA ships its next-generation DGX and the project has sufficient
 budget. It is not released, has no fixed date, and is not a current product
 commitment. Linxira OS is not affiliated with or endorsed by the Arch Linux ARM

@@ -1,6 +1,6 @@
 # Arch Wiki
 
-Linxira OS is built directly on Arch Linux, so the Arch Wiki is the primary upstream documentation for system administration, packages, hardware and desktop configuration.
+Linxira is built directly on Arch Linux, so the Arch Wiki is the primary upstream documentation for system administration, packages, hardware and desktop configuration.
 
 ## Why use the Arch Wiki
 
